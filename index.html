@@ -1,42 +1,31 @@
 <!DOCTYPE html>
-<html lang="zh">
-<head>
-<meta charset="UTF-8">
+<html lang="zh"><head><meta charset="UTF-8">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { font-family: "Microsoft YaHei", "PingFang SC", "Helvetica Neue", sans-serif; background: #eef1f6; width: 1080px; padding: 36px 40px; color: #1f2937; }
+  body { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; background: #eef1f6; width: 1080px; padding: 36px 40px; color: #1f2937; }
   a { color: #1d4ed8; text-decoration: none; }
-  img { display: block; }
-
-  /* ===== 报头 ===== */
+  img { display: block; max-width: 100%; }
   .masthead { display: flex; align-items: flex-end; justify-content: space-between; padding: 10px 6px 18px; border-bottom: 3px solid #0f2a5f; margin-bottom: 22px; }
-  .masthead .left h1 { font-size: 58px; font-weight: 900; color: #0f2a5f; letter-spacing: 4px; line-height: 1; }
-  .masthead .left .en { font-size: 16px; color: #9ca3af; letter-spacing: 6px; margin-top: 6px; font-family: Georgia, serif; }
-  .masthead .right { text-align: right; font-size: 20px; color: #374151; line-height: 1.8; }
-  .masthead .right .date { font-size: 26px; font-weight: 800; color: #0f2a5f; }
-  .masthead .right .tag { display: inline-block; background: #0f2a5f; color: #fff; border-radius: 999px; font-size: 16px; padding: 4px 14px; margin-top: 4px; }
-
-  /* ===== Hero ===== */
-  .hero { position: relative; border-radius: 20px; overflow: hidden; margin-bottom: 28px; box-shadow: 0 10px 30px rgba(15,42,95,.25); }
-  .hero img { width: 100%; height: 430px; object-fit: cover; }
-  .hero .overlay { position: absolute; left: 0; right: 0; bottom: 0; background: linear-gradient(transparent, rgba(8,20,45,.88)); padding: 60px 36px 26px; color: #fff; }
-  .hero .overlay .kicker { font-size: 18px; letter-spacing: 6px; color: #fcd34d; margin-bottom: 8px; }
-  .hero .overlay h2 { font-size: 40px; font-weight: 900; letter-spacing: 2px; }
-  .hero .overlay .sub { font-size: 21px; opacity: .92; margin-top: 8px; }
-
-  /* ===== 关键数据条 ===== */
-  .statbar { display: flex; gap: 14px; margin-bottom: 28px; }
-  .stat { flex: 1; background: #fff; border-radius: 16px; padding: 18px 14px 14px; text-align: center; box-shadow: 0 4px 14px rgba(15,42,95,.08); border-top: 5px solid #1d4ed8; }
-  .stat .num { font-size: 36px; font-weight: 800; color: #0f2a5f; line-height: 1.15; }
+  .masthead .left h1 { font-size: 54px; font-weight: 900; color: #0f2a5f; letter-spacing: 4px; line-height: 1; }
+  .masthead .left .en { font-size: 15px; color: #9ca3af; letter-spacing: 5px; margin-top: 6px; font-family: Georgia, serif; }
+  .masthead .right { text-align: right; font-size: 19px; color: #374151; line-height: 1.8; }
+  .masthead .right .date { font-size: 25px; font-weight: 800; color: #0f2a5f; }
+  .masthead .right .tag { display: inline-block; background: #0f2a5f; color: #fff; border-radius: 999px; font-size: 15px; padding: 4px 13px; margin-top: 4px; }
+  .hero { position: relative; border-radius: 20px; overflow: hidden; margin-bottom: 26px; box-shadow: 0 10px 30px rgba(15,42,95,.25); }
+  .hero img { width: 100%; height: 400px; object-fit: cover; }
+  .hero .overlay { position: absolute; left: 0; right: 0; bottom: 0; background: linear-gradient(transparent, rgba(8,20,45,.88)); padding: 55px 34px 24px; color: #fff; }
+  .hero .overlay .kicker { font-size: 17px; letter-spacing: 5px; color: #fcd34d; margin-bottom: 7px; }
+  .hero .overlay h2 { font-size: 36px; font-weight: 900; letter-spacing: 2px; }
+  .hero .overlay .sub { font-size: 20px; opacity: .92; margin-top: 7px; }
+  .statbar { display: flex; gap: 13px; margin-bottom: 26px; }
+  .stat { flex: 1; background: #fff; border-radius: 16px; padding: 17px 13px 13px; text-align: center; box-shadow: 0 4px 14px rgba(15,42,95,.08); border-top: 5px solid #1d4ed8; }
+  .stat .num { font-size: 33px; font-weight: 800; color: #0f2a5f; line-height: 1.15; }
   .stat .num em { font-style: normal; color: #c9a227; }
-  .stat .lbl { font-size: 15px; color: #6b7280; margin-top: 7px; line-height: 1.5; }
-
-  /* ===== 通用区块 ===== */
-  .sec { margin-bottom: 28px; }
-  .sec-title { font-size: 30px; font-weight: 800; padding: 16px 28px; border-radius: 14px 14px 0 0; color: #fff; display: flex; align-items: center; gap: 12px; }
-  .sec-title .hint { font-size: 17px; font-weight: 400; opacity: .85; margin-left: auto; }
-  .sec-body { background: #fff; border-radius: 0 0 16px 16px; padding: 24px 30px; box-shadow: 0 6px 20px rgba(15,42,95,.07); }
-
+  .stat .lbl { font-size: 14px; color: #6b7280; margin-top: 6px; line-height: 1.5; }
+  .sec { margin-bottom: 26px; }
+  .sec-title { font-size: 29px; font-weight: 800; padding: 15px 27px; border-radius: 14px 14px 0 0; color: #fff; display: flex; align-items: center; gap: 12px; }
+  .sec-title .hint { font-size: 16px; font-weight: 400; opacity: .85; margin-left: auto; }
+  .sec-body { background: #fff; border-radius: 0 0 16px 16px; padding: 22px 28px; box-shadow: 0 6px 20px rgba(15,42,95,.07); }
   .c-blue { background: linear-gradient(135deg, #1d4ed8, #3b82f6); }
   .c-green { background: linear-gradient(135deg, #047857, #10b981); }
   .c-orange { background: linear-gradient(135deg, #c2410c, #f97316); }
@@ -44,275 +33,169 @@
   .c-gold { background: linear-gradient(135deg, #92400e, #d97706); }
   .c-teal { background: linear-gradient(135deg, #0e7490, #06b6d4); }
   .c-navy { background: linear-gradient(135deg, #1e3a8a, #4f46e5); }
-
-  /* ===== 今日焦点 ===== */
-  .focus { display: flex; gap: 16px; }
-  .fcard { flex: 1; background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 16px rgba(15,42,95,.10); }
-  .fcard .fimg { height: 168px; overflow: hidden; position: relative; }
-  .fcard .fimg img { width: 100%; height: 100%; object-fit: cover; }
-  .fcard .fimg .badge { position: absolute; top: 10px; left: 10px; background: rgba(255,255,255,.92); color: #0f2a5f; font-size: 15px; font-weight: 800; border-radius: 999px; padding: 3px 12px; }
-  .fcard .fbody { padding: 16px 18px 18px; }
-  .fcard .fbody h4 { font-size: 23px; color: #0f2a5f; margin-bottom: 8px; line-height: 1.4; }
-  .fcard .fbody p { font-size: 19px; color: #4b5563; line-height: 1.6; }
-  .fcard .fbody p b { color: #c2410c; }
-
-  /* ===== 要点列表 ===== */
-  .item { padding: 13px 0; border-bottom: 1px dashed #e5e7eb; display: flex; gap: 16px; }
+  .item { padding: 12px 0; border-bottom: 1px dashed #e5e7eb; display: flex; gap: 15px; }
   .item:last-child { border-bottom: none; }
-  .item .n { flex: 0 0 40px; height: 40px; border-radius: 10px; background: #eef2ff; color: #1e3a8a; font-size: 20px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-top: 2px; }
-  .item .t { font-size: 22px; line-height: 1.65; color: #1f2937; }
+  .item .n { flex: 0 0 38px; height: 38px; border-radius: 10px; background: #eef2ff; color: #1e3a8a; font-size: 19px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-top: 2px; }
+  .item .t { font-size: 21px; line-height: 1.65; color: #1f2937; }
   .item .t b { color: #0f2a5f; }
-  .item .t .hl { background: #fef3c7; color: #92400e; border-radius: 6px; padding: 1px 8px; font-weight: 700; }
-
-  /* ===== 图文双栏 ===== */
-  .duo { display: flex; gap: 24px; align-items: stretch; }
+  .item .t .hl { background: #fef3c7; color: #92400e; border-radius: 6px; padding: 1px 7px; font-weight: 700; }
+  .duo { display: flex; gap: 22px; align-items: stretch; }
   .duo .txt { flex: 1.25; }
   .duo .pic { flex: 1; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 14px rgba(15,42,95,.12); }
-  .duo .pic img { width: 100%; height: 100%; object-fit: cover; min-height: 320px; }
-  .piccap { font-size: 15px; color: #9ca3af; text-align: center; padding: 8px 10px 4px; }
-
-  /* ===== 子标题 ===== */
-  .sub-h { font-size: 24px; font-weight: 800; color: #0f2a5f; margin: 20px 0 10px; display: flex; align-items: center; gap: 10px; }
-  .sub-h::before { content: ""; width: 7px; height: 24px; border-radius: 4px; background: linear-gradient(#1d4ed8, #3b82f6); display: inline-block; }
-
-  /* ===== 行业动态 ===== */
-  .news { display: flex; gap: 18px; background: #f8fafc; border-left: 5px solid #10b981; border-radius: 12px; padding: 16px 20px; margin-bottom: 12px; align-items: flex-start; }
-  .news .nt { flex: 0 0 34px; height: 34px; border-radius: 9px; background: #10b981; color: #fff; font-size: 18px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-top: 2px; }
-  .news .nbody h4 { font-size: 22px; color: #065f46; margin-bottom: 5px; }
-  .news .nbody p { font-size: 19px; color: #374151; line-height: 1.6; }
-  .news .nbody .meaning { margin-top: 8px; background: #ecfdf5; border-radius: 8px; padding: 10px 14px; font-size: 18px; line-height: 1.6; color: #065f46; }
+  .duo .pic img { width: 100%; height: 100%; object-fit: cover; min-height: 300px; }
+  .piccap { font-size: 14px; color: #9ca3af; text-align: center; padding: 7px 10px 3px; }
+  .sub-h { font-size: 23px; font-weight: 800; color: #0f2a5f; margin: 18px 0 9px; display: flex; align-items: center; gap: 9px; }
+  .sub-h::before { content: ""; width: 7px; height: 23px; border-radius: 4px; background: linear-gradient(#1d4ed8, #3b82f6); display: inline-block; }
+  .news { display: flex; gap: 16px; background: #f8fafc; border-left: 5px solid #10b981; border-radius: 12px; padding: 15px 19px; margin-bottom: 11px; align-items: flex-start; }
+  .news .nt { flex: 0 0 32px; height: 32px; border-radius: 9px; background: #10b981; color: #fff; font-size: 17px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-top: 2px; }
+  .news .nbody h4 { font-size: 21px; color: #065f46; margin-bottom: 5px; }
+  .news .nbody p { font-size: 18px; color: #374151; line-height: 1.6; }
+  .news .nbody .meaning { margin-top: 7px; background: #ecfdf5; border-radius: 8px; padding: 9px 13px; font-size: 17px; line-height: 1.6; color: #065f46; }
   .news .nbody .meaning b { color: #047857; }
-
-  /* ===== 案例步骤 ===== */
-  .steps { display: flex; gap: 10px; margin: 16px 0 4px; }
-  .step { flex: 1; background: #fff7ed; border: 1px solid #fed7aa; border-radius: 12px; padding: 13px 12px; }
-  .step .snum { font-size: 15px; font-weight: 800; color: #c2410c; }
-  .step .sname { font-size: 20px; font-weight: 800; color: #7c2d12; margin: 3px 0; }
-  .step .sdesc { font-size: 16px; color: #9a3412; line-height: 1.55; }
-
-  /* ===== 趋势 ===== */
+  table { width: 100%; border-collapse: collapse; margin-top: 5px; font-size: 19px; }
+  th { background: #1e3a8a; color: #fff; padding: 11px 12px; text-align: left; }
+  td { padding: 11px 12px; border-bottom: 1px solid #e5e7eb; line-height: 1.6; vertical-align: top; }
+  tr:nth-child(even) td { background: #f8fafc; }
+  td.dt { white-space: nowrap; color: #0f2a5f; font-weight: 700; }
   .trends { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  .trend { background: #f5f3ff; border-radius: 12px; padding: 15px 18px; border-left: 5px solid #7c3aed; }
-  .trend .tno { font-size: 15px; font-weight: 800; color: #6d28d9; }
-  .trend h4 { font-size: 21px; color: #4c1d95; margin: 4px 0 6px; }
-  .trend p { font-size: 18px; color: #5b21b6; line-height: 1.6; }
-
-  /* ===== 四宫格 ===== */
-  .grid4 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-  .card4 { background: #fffbeb; border-radius: 14px; padding: 18px 20px; border-top: 5px solid #d97706; }
-  .card4 .c4t { font-size: 21px; font-weight: 800; color: #78350f; margin-bottom: 8px; }
-  .card4 li { font-size: 17px; color: #92400e; line-height: 1.6; padding-left: 16px; position: relative; margin-bottom: 4px; list-style: none; }
+  .trend { background: #f5f3ff; border-radius: 12px; padding: 14px 17px; border-left: 5px solid #7c3aed; }
+  .trend .tno { font-size: 14px; font-weight: 800; color: #6d28d9; }
+  .trend h4 { font-size: 20px; color: #4c1d95; margin: 4px 0 6px; }
+  .trend p { font-size: 17px; color: #5b21b6; line-height: 1.6; }
+  .grid4 { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
+  .card4 { background: #fffbeb; border-radius: 14px; padding: 16px 19px; border-top: 5px solid #d97706; }
+  .card4 .c4t { font-size: 20px; font-weight: 800; color: #78350f; margin-bottom: 7px; }
+  .card4 li { font-size: 16px; color: #92400e; line-height: 1.6; padding-left: 15px; position: relative; margin-bottom: 4px; list-style: none; }
   .card4 li::before { content: "▸"; position: absolute; left: 0; color: #f59e0b; }
-  .quote { margin-top: 16px; background: linear-gradient(135deg, #92400e, #d97706); border-radius: 12px; padding: 16px 24px; color: #fff; font-size: 22px; font-weight: 700; text-align: center; letter-spacing: 1px; }
-
-  /* ===== 下周关注 ===== */
-  .watch { display: flex; gap: 12px; }
-  .witem { flex: 1; background: #f0fdfa; border: 1px solid #cffafe; border-radius: 12px; padding: 14px 12px; }
-  .witem .wno { font-size: 16px; font-weight: 800; color: #0e7490; margin-bottom: 5px; }
-  .witem .wt { font-size: 17px; color: #155e75; line-height: 1.55; }
-
-  .footer { text-align: center; font-size: 16px; color: #9ca3af; margin-top: 22px; line-height: 1.8; }
-</style>
-</head>
+  .quote { margin-top: 15px; background: linear-gradient(135deg, #92400e, #d97706); border-radius: 12px; padding: 15px 22px; color: #fff; font-size: 21px; font-weight: 700; text-align: center; letter-spacing: 1px; }
+  .watch { display: flex; gap: 11px; }
+  .witem { flex: 1; background: #f0fdfa; border: 1px solid #cffafe; border-radius: 12px; padding: 13px 11px; }
+  .witem .wno { font-size: 15px; font-weight: 800; color: #0e7490; margin-bottom: 4px; }
+  .witem .wt { font-size: 16px; color: #155e75; line-height: 1.55; }
+  .footer { text-align: center; font-size: 15px; color: #9ca3af; margin-top: 20px; line-height: 1.8; }
+</style></head>
 <body>
 
-<!-- ===== 报头 ===== -->
-<div class="masthead">
-  <div class="left">
-    <h1>城市更新日报</h1>
-    <div class="en">CITY RENEWAL DAILY · WEEKLY DEEP DIVE</div>
-  </div>
-  <div class="right">
-    <div class="date">2026.08.16 · 周日</div>
-    观察窗口 8.10 — 8.16<br>
-    <span class="tag">🌿 周末深度版</span>
-  </div>
-</div>
+    <div class="masthead">
+      <div class="left"><h1>城市更新日报</h1><div class="en">CITY RENEWAL DAILY</div></div>
+      <div class="right"><div class="date">2026.08.16</div><span class="tag">🌿 每日速览</span></div>
+    </div>
 
-<!-- ===== Hero ===== -->
-<div class="hero">
-  <img src="img/hero.jpg?v=2" alt="LOFT49">
-  <div class="overlay">
-    <div class="kicker">◆ 本周头条 · 深度案例</div>
-    <h2>杭州 LOFT49 · "金缮城市"</h2>
-    <div class="sub">不推倒、不仿古，顺着裂缝注入金线 —— 工业遗存更新的设计溢价样板</div>
-  </div>
-</div>
-
-<!-- ===== 关键数据条 ===== -->
-<div class="statbar">
-  <div class="stat"><div class="num"><em>970</em>亿</div><div class="lbl">中央预算内投资<br>城市更新专项</div></div>
-  <div class="stat"><div class="num"><em>1600</em>亿</div><div class="lbl">超长期国债·地下管网<br>同比 +250 亿</div></div>
-  <div class="stat"><div class="num"><em>132</em>次</div><div class="lbl">年内地方政策<br>第二高频方向</div></div>
-  <div class="stat"><div class="num"><em>4省20城</em></div><div class="lbl">地方条例落地<br>国家法规研究启动</div></div>
-  <div class="stat"><div class="num"><em>5000</em>个</div><div class="lbl">"十五五"完整社区<br>建设改造目标</div></div>
-</div>
-
-<!-- ===== 今日焦点 ===== -->
-<div class="sec">
-  <div class="sec-title c-navy">🔥 今日最值得关注 <span class="hint">TOP 3 · 一眼看尽</span></div>
-  <div class="sec-body">
-    <div class="focus">
-      <div class="fcard">
-        <div class="fimg"><img src="img/case2.jpg?v=2" alt=""><span class="badge">01 · 政策资金</span></div>
-        <div class="fbody">
-          <h4>970亿 + 1600亿 双资金落地</h4>
-          <p>中央预算内专项与管网国债均已明确，<b>专项债可作资本金、REITs 首次写入五年规划</b>——城市更新进入"资本造血"时代。</p>
+        <div class="hero"><img src="img/hero.jpg" alt="城市更新">
+          <div class="overlay"><div class="kicker">◆ 城市更新 · 每日观察</div>
+          <h2>周末深度城市更新周报 | 2026年08月16日（周日·周末版）</h2>
+          <div class="sub">政策 · 行业 · 案例 · 趋势 一站速览</div></div>
         </div>
-      </div>
-      <div class="fcard">
-        <div class="fimg"><img src="img/community_oldcity.jpg?v=2" alt=""><span class="badge">02 · 成效标尺</span></div>
-        <div class="fbody">
-          <h4>"四好"成为新标尺</h4>
-          <p>好房子 · 好小区 · 好社区 · 好城区，设计标准从"改没改"升级为<b>"好不好"</b>，5000 个完整社区目标锁定。</p>
+<div class="statbar"><div class="stat"><div class="num"><em>132</em>次</div><div class="lbl">关键数据</div></div><div class="stat"><div class="num"><em>970</em>亿</div><div class="lbl">关键数据</div></div><div class="stat"><div class="num"><em>1600</em>亿</div><div class="lbl">关键数据</div></div><div class="stat"><div class="num"><em>250</em>亿</div><div class="lbl">关键数据</div></div><div class="stat"><div class="num"><em>5000</em>个</div><div class="lbl">关键数据</div></div></div>
+
+        <div class="sec">
+          <div class="sec-title c-navy">📋 📋 本周概览</div>
+          <div class="sec-body"><div class="item"><div class="n">✓</div><div class="t"><b>政策主线延续"十五五"落地节奏</b>：本周无新的国家级重量级文件发布，行业焦点集中在《城市更新"十五五"规划》（国发〔2026〕12号）印发后的地方实施方案与配套细则陆续出台；据普睿研究中心统计，截至8月9日今年地方城市更新政策出台频次已达132次，占各类稳楼市政策15%，仅次于公积金优化。</div></div>
+<div class="item"><div class="n">✓</div><div class="t"><b>资金端信号密集</b>：2026年中央预算内投资城市更新专项970亿元、超长期特别国债支持地下管网1600亿元（同比+250亿）均已明确；专项债可用于项目资本金、REITs写入五年规划，城市更新市场化融资通道持续拓宽。</div></div>
+<div class="item"><div class="n">✓</div><div class="t"><b>"四好"（好房子、好小区、好社区、好城区）成为衡量更新成效的新标尺</b>，人民日报8月3日长篇报道系统梳理"四好"空间建设进展，完整社区建设改造目标锁定"十五五"5000个社区。</div></div>
+<div class="item"><div class="n">✓</div><div class="t"><b>地方立法提速</b>：全国已有4个省份和20个城市出台城市更新地方性条例；《成都市城市更新条例》6月1日已施行，北京、上海等地条例实施经验进入复制推广期。</div></div>
+<div class="item"><div class="n">✓</div><div class="t"><b>本周案例看点</b>：杭州LOFT49产业遗存更新（"金缮城市"理念）、南京发布12个城市更新"读城"推荐点位、武汉青和居社区"天天敲门组"共同缔造实践。</div></div></div>
         </div>
-      </div>
-      <div class="fcard">
-        <div class="fimg"><img src="img/factory_brick.jpg?v=2" alt=""><span class="badge">03 · 制度提速</span></div>
-        <div class="fbody">
-          <h4>4省20城立法 + 国家法规研究</h4>
-          <p>地方条例进入复制推广期，中央财政转向<b>"样板片区 + 机制建设"双轨</b>——地方竞争从争资金转向比制度创新。</p>
+        <div class="sec">
+          <div class="sec-title c-blue">🏛 🏛 本周政策综述（8月10日—16日及近期要点）</div>
+          <div class="sec-body"><div class="duo"><div class="txt"><div class="sub-h">国家级政策回溯（本周无新增，以下为在施重点）</div>
+<table><tr><th>时间</th><th>文件/事件</th><th>核心要点</th><th>来源</th></tr><tr><td>2026年5月28日</td><td>《城市更新"十五五"规划》（国发〔2026〕12号）</td><td>城市更新领域首部国家级专项规划；10项主要指标、23项重点任务；首次明确专项债可作项目资本金、REITs写入规划、"政府+市场+居民"三方共担机制；"十五五"在5000个社区实施完整社区建设改造</td><td>财联社 https://www.cls.cn/detail/2384475</td></tr><tr><td>2026年6月8日</td><td>国新办政策例行吹风会介绍《规划》</td><td>住建部副部长秦海翔：国家层面正研究制定城市更新法规；全国已有4个省份、20个城市出台地方性条例；2026年中央预算内投资城市更新专项970亿元，惠及约800万户；"两重"支持地下管网1600亿元（同比+250亿）</td><td>新华网 https://www.news.cn/politics/20260609/f7e9687fb2ad4bbfad7e492d721da859/c.html</td></tr><tr><td>2026年4月</td><td>财政部、住建部《关于开展2026年度中央财政支持实施城市更新行动的通知》</td><td>两大方向：重点样板片区建设（有形工程）+城市更新机制建设（制度探索）；2026年评选不超过15个地级及以上城市给予定额补助</td><td>毕节市政府网转发 https://www.bijie.gov.cn/bm/bjszfcxjsj/dt/bmdt/202604/t20260430_90092745.html</td></tr></table>
+<div class="sub-h">本周地方动态（8月10日—16日）</div>
+<div class="item"><div class="n">•</div><div class="t"><b>政策频次统计</b>：据普睿研究中心，截至8月9日2026年地方城市更新政策出台132次，为仅次于公积金优化的第二高频政策方向（来源：网易财经 https://www.163.com/dy/article/L41L73Q405568W0A.html）。本周处于地方政策消化期，未见省级重量级新文件，以项目推进类动态为主。</div></div>
+<div class="item"><div class="n">•</div><div class="t"><b>合肥"好房子"行动</b>：合肥出台"好房子"建设行动方案，推进完整社区与创新型产业社区、商务社区、活力街区融合，打造"出门即服务、步行即生活"的15分钟高品质生活圈，2026年底建成50个完整社区（来源：网易订阅 https://www.163.com/dy/article/L4477S4505568W0A.html）。</div></div>
+<div class="item"><div class="n">•</div><div class="t"><b>武汉</b>：武汉市住房和城市更新局持续完善新建商品房销售全过程监管配套政策解读，城市更新与商品房市场治理协同推进（来源：武汉市住房和城市更新局官网 https://zgj.wuhan.gov.cn/）。</div></div>
+<div class="sub-h">政策趋势研判</div>
+<div class="item"><div class="n">✓</div><div class="t"><b>从"项目清单"走向"制度供给"</b>：中央财政支持方向从单一补项目转向"样板片区+机制建设"双轨，机制类支持是全新探索，未来地方竞争将从争资金转向比制度创新。</div></div>
+<div class="item"><div class="n">✓</div><div class="t"><b>法规标准体系加速成型</b>：4省20城条例落地后，国家层面法规研究已启动，城市更新专项标准体系（体检、设计、验收、运营）将逐步健全。</div></div>
+<div class="item"><div class="n">✓</div><div class="t"><b>资金组合拳常态化</b>：中央预算内投资+超长期特别国债+专项债资本金+REITs+社会资本，多层级资金工具箱已成标配，公益性项目与经营性项目分类施策。</div></div></div>
+              <div class="pic"><img src="img/urban_renewal.jpg" alt=""><div class="piccap">配图 · 城市更新</div></div></div></div>
         </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ===== 政策综述 ===== -->
-<div class="sec">
-  <div class="sec-title c-blue">🏛 政策综述 <span class="hint">本周无新增国家级文件 · 在施重点 3 项</span></div>
-  <div class="sec-body">
-    <div class="item"><div class="n">05</div><div class="t"><b>《城市更新"十五五"规划》</b>（国发〔2026〕12号 · 5.28）｜10 项指标、23 项任务，<span class="hl">首部国家级专项规划</span>。<span style="font-size:16px;color:#6b7280"> <a href="https://www.cls.cn/detail/2384475">财联社 ↗</a></span></div></div>
-    <div class="item"><div class="n">06</div><div class="t"><b>国新办吹风会</b>（6.8 · 秦海翔）｜970 亿惠及约 800 万户；<span class="hl">国家层面法规研究启动</span>。<span style="font-size:16px;color:#6b7280"> <a href="https://www.news.cn/politics/20260609/f7e9687fb2ad4bbfad7e492d721da859/c.html">新华网 ↗</a></span></div></div>
-    <div class="item"><div class="n">04</div><div class="t"><b>中央财政支持行动通知</b>（财政部·住建部）｜<span class="hl">样板片区 + 机制建设双轨</span>，年内评 ≤15 城定额补助。<span style="font-size:16px;color:#6b7280"> <a href="https://www.bijie.gov.cn/bm/bjszfcxjsj/dt/bmdt/202604/t20260430_90092745.html">毕节市政府网 ↗</a></span></div></div>
-    <div class="duo" style="margin-top:18px;">
-      <div class="txt">
-        <div class="sub-h">地方动态 · 本周 3 则</div>
-        <div class="item"><div class="n">📊</div><div class="t"><b>政策频次</b>：年内地方政策 132 次，仅次于公积金优化；本周处消化期，以项目推进为主。</div></div>
-        <div class="item"><div class="n">🏘</div><div class="t"><b>合肥"好房子"</b>：15 分钟生活圈，<b>2026 年底建成 50 个完整社区</b>。<span style="font-size:16px;color:#6b7280"> <a href="https://www.163.com/dy/article/L4477S4505568W0A.html">网易 ↗</a></span></div></div>
-        <div class="item"><div class="n">🏙</div><div class="t"><b>武汉</b>：住更局完善商品房销售全过程监管配套，更新与市场治理协同推进。</div></div>
-        <div class="sub-h">趋势研判</div>
-        <div class="item"><div class="n">→</div><div class="t"><b>制度供给</b>取代项目清单｜<b>法规标准体系</b>加速成型｜<b>资金组合拳</b>常态化（央投+国债+专项债+REITs+社会资本）。</div></div>
-      </div>
-      <div class="pic"><img src="img/urban_renewal.jpg?v=2" alt=""><div class="piccap">政策密集期 = 项目释放期</div></div>
-    </div>
-  </div>
-</div>
-
-<!-- ===== 行业动态 ===== -->
-<div class="sec">
-  <div class="sec-title c-green">🏗 行业动态 <span class="hint">4 条 · 每条附设计院意义</span></div>
-  <div class="sec-body">
-    <div class="news"><div class="nt">1</div><div class="nbody">
-      <h4>城市更新按下"加速键"，年内政策近百条</h4>
-      <p>成为稳投资、稳楼市、惠民生核心抓手。</p>
-      <div class="meaning">💡 <b>对设计院</b>：政策密集期 = 项目释放期，样板片区直接转化设计业务；机制类支持要求"政策研究+投融资咨询+规划设计"一体化。</div>
-    </div></div>
-    <div class="news"><div class="nt">2</div><div class="nbody">
-      <h4>"四好"空间成为成效标尺（人民日报 8.3）</h4>
-      <p>好房子起步成势、老旧小区改造提速、完整社区扩面提质。</p>
-      <div class="meaning">💡 <b>对设计院</b>：评审硬指标转向"好不好"（层高/隔音/适老化/15 分钟圈），需建"四好"设计方法论与评价工具。</div>
-    </div></div>
-    <div class="news"><div class="nt">3</div><div class="nbody">
-      <h4>融资模式持续优化，金融活水赋能</h4>
-      <p>大体量走 REITs，中小体量结构化融资，专项债作资本金撬动社会资本。</p>
-      <div class="meaning">💡 <b>对设计院</b>：方案前置"现金流闭环"，可 REITs 化资产与公益设施打包平衡；联合金融机构输出"设计+融资测算"一揽子方案。</div>
-    </div></div>
-    <div class="news"><div class="nt">4</div><div class="nbody">
-      <h4>上海城中村改造冲刺：2026 底全面启动、2027 基本完成</h4>
-      <p>累计启动 118 个项目，招商推介成为吸引社会资本关键。</p>
-      <div class="meaning">💡 <b>对设计院</b>：上海模式成范本；从"做规划"延伸至"做产品策划+运营测算"，服务政府招商。</div>
-    </div></div>
-  </div>
-</div>
-
-<!-- ===== 深度案例 ===== -->
-<div class="sec">
-  <div class="sec-title c-orange">📐 深度案例 · 杭州 LOFT49 <span class="hint">金缮城市 · 生机街区</span></div>
-  <div class="sec-body">
-    <div class="duo">
-      <div class="pic" style="flex:1"><img src="img/case1.jpg?v=2" alt=""><div class="piccap">LOFT49 改造实景 · 新旧共生</div></div>
-      <div class="txt" style="flex:1.2">
-        <p style="font-size:21px;line-height:1.75;color:#374151;">前身产业遗存厂区，<b>line+ 建筑事务所</b>主持设计。核心理念借鉴<b>日本金缮工艺</b>——"以金补裂、化残为美"：<b>不推倒、不仿古，顺着裂缝注入金线</b>，保留桁架红砖肌理，让修补痕迹成为美学语言。</p>
-        <div class="sub-h">可借鉴的通用打法</div>
-        <div class="steps">
-          <div class="step"><div class="snum">STEP 1</div><div class="sname">价值认定</div><div class="sdesc">分级评估，守住遗产底线与开发容量</div></div>
-          <div class="step"><div class="snum">STEP 2</div><div class="sname">内容前置</div><div class="sdesc">先定产业运营，再反推空间产品</div></div>
-          <div class="step"><div class="snum">STEP 3</div><div class="sname">金缮式设计</div><div class="sdesc">最小干预，可逆可识别的当代介入</div></div>
-          <div class="step"><div class="snum">STEP 4</div><div class="sname">运营反哺</div><div class="sdesc">租金覆盖投入，具备 REITs 化潜力</div></div>
+        <div class="sec">
+          <div class="sec-title c-green">🏗 🏗 行业动态</div>
+          <div class="sec-body"><div class="duo"><div class="txt"><div class="sub-h">1. 城市更新按下"加速键"，年内政策近百条</div>
+<p style="font-size:20px;line-height:1.7;color:#374151;margin-bottom:8px;">证券时报·e公司梳理：今年4月财政部、住建部发布2026年度中央财政支持城市更新行动通知；5月《城市更新"十五五"规划》出台；年内地方政策出台近百条，城市更新成为稳投资、稳楼市、惠民生的核心抓手。</p>
+<div class="item"><div class="n">•</div><div class="t"><b>对设计院的意义</b>：政策密集期=项目释放期，样板片区建设类项目（基础设施、社区改造、历史街区活化）将直接转化为设计业务需求；机制建设类支持则要求设计院具备"政策研究+投融资咨询+规划设计"一体化能力。</div></div>
+<div class="item"><div class="n">•</div><div class="t">来源：证券时报 https://www.stcn.com/article/detail/4036338.html</div></div>
+<div class="sub-h">2. "四好"空间成为更新成效标尺</div>
+<p style="font-size:20px;line-height:1.7;color:#374151;margin-bottom:8px;">人民日报《推进城市更新 打造"四好"空间》（8月3日）："好房子"建设起步成势、老旧小区改造加快推进、完整社区建设扩面提质、"好城区"建设一体推进。</p>
+<div class="item"><div class="n">•</div><div class="t"><b>对设计院的意义</b>：设计标准从"改没改"升级为"好不好"，好房子（层高、隔音、适老化）、好社区（15分钟生活圈、全龄友好）成为方案评审的硬指标，设计院需建立"四好"导向的设计方法论与评价工具。</div></div>
+<div class="item"><div class="n">•</div><div class="t">来源：中青网转载人民日报 https://qnzs.youth.cn/tsxq/202608/t20260803_16796825.htm</div></div>
+<div class="sub-h">3. 融资模式持续优化，金融活水赋能城市更新</div>
+<p style="font-size:20px;line-height:1.7;color:#374151;margin-bottom:8px;">新华网5月25日报道：城市更新规模扩大需要体系化、可持续金融支持；大体量长周期项目依托REITs对接资本市场，中小体量项目采用结构化融资；专家建议探索专项债作一定比例项目资本金，撬动社会资本进入老旧小区、历史街区等公益性项目。</p>
+<div class="item"><div class="n">•</div><div class="t"><b>对设计院的意义</b>：方案设计须前置考虑"现金流闭环"——可REITs化的资产（产业园、租赁住房、商业街区）与公益类设施打包平衡；设计院可联合金融机构输出"设计+融资测算"一揽子方案，提升中标竞争力。</div></div>
+<div class="item"><div class="n">•</div><div class="t">来源：新华网 https://www.news.cn/20260525/c666a81a61ed404dae2d91e2612748f7/c.html</div></div>
+<div class="sub-h">4. 上海城中村改造进入冲刺期</div>
+<p style="font-size:20px;line-height:1.7;color:#374151;margin-bottom:8px;">上海部署：到2026年底全面启动整体改造项目，到2027年基本完成城中村整体改造工作；累计已启动改造项目118个；招商推介成为吸引社会资本关键一环。</p>
+<div class="item"><div class="n">•</div><div class="t"><b>对设计院的意义</b>：上海模式（整体改造+招商前置+片区统筹）将为其他城市提供范本；设计院在城中村改造中应从"做规划"延伸至"做产品策划+运营测算"，服务政府招商需求。</div></div>
+<div class="item"><div class="n">•</div><div class="t">来源：上海市政府 https://www.shanghai.gov.cn/nw31406/20251022/d6e27eb35ef44884a3cf207aa8deb866.html</div></div></div>
+              <div class="pic"><img src="img/factory_brick.jpg" alt=""><div class="piccap">配图 · 城市更新</div></div></div></div>
         </div>
-        <div style="margin-top:14px;font-size:19px;color:#374151;line-height:1.7;">
-          <b style="color:#9a3412;">对设计院：</b>工业遗存是<b>"设计溢价"最高赛道</b>；需组建"遗产评估+空间设计+产业策划+运营测算"复合团队；对标住建部典型案例（永新古城、恩宁路）申报。
-          <span style="font-size:15px;color:#6b7280;display:block;margin-top:6px;"><a href="https://www.uedmagazine.net/?m=home&c=View&a=index&aid=3392">来源：UED 杂志 ↗</a> ｜ <a href="https://zjt.hubei.gov.cn/bmdt/dtyw/mtjj/202503/t20250324_5587453.shtml">住建部典型案例集 ↗</a></span>
+        <div class="sec">
+          <div class="sec-title c-orange">📐 📐 深度案例：杭州LOFT49产业遗存更新 —— "金缮城市，生机街区"</div>
+          <div class="sec-body"><div class="duo"><div class="txt"><div class="sub-h">项目概况</div>
+<p style="font-size:20px;line-height:1.7;color:#374151;margin-bottom:8px;">杭州LOFT49前身为产业遗存厂区，地处文创产业集聚区，是杭州工业遗存更新与文创产业双重背景下的标志性项目，由line+建筑事务所主持设计，以"金缮城市"（Kintsugi）为核心理念——借鉴日本金缮修复工艺"以金补裂、化残为美"的哲学，将工业遗存视为城市记忆的"残缺之美"，通过精细化介入实现新旧共生。</p>
+<div class="sub-h">设计理念拆解</div>
+<div class="item"><div class="n">✓</div><div class="t"><b>金缮式更新哲学</b>：不推倒重来、不仿古造旧，而是"顺着裂缝注入金线"——保留厂房结构骨架、桁架、红砖肌理等工业记忆载体，用新材料、新功能填补缺失部分，让修补痕迹本身成为美学语言。</div></div>
+<div class="item"><div class="n">✓</div><div class="t"><b>街区级整体营造</b>：从单一厂房改造升级为"生机街区"营造，统筹建筑、街道、公共空间与产业业态，将文创产业导入与空间更新同步，形成"设计-产业-运营"闭环。</div></div>
+<div class="item"><div class="n">✓</div><div class="t"><b>工业遗存与文创基因共振</b>：LOFT49所在的拱墅区运河工业带本身有深厚文创积累，项目以产业遗存为空间容器、以文创内容为活力内核，避免"空壳化"更新。</div></div>
+<div class="sub-h">实施路径（可借鉴的通用打法）</div>
+<div class="item"><div class="n">•</div><div class="t"><b>第一步 价值认定</b>：对厂区建筑进行分级评估（保留/改造/置换），明确工业遗产保护底线与可开发容量；</div></div>
+<div class="item"><div class="n">•</div><div class="t"><b>第二步 内容前置</b>：先锁定目标产业与运营主体，再反推空间产品（办公、展陈、商业、公共艺术），防止"先改造后找产业"；</div></div>
+<div class="item"><div class="n">•</div><div class="t"><b>第三步 金缮式设计</b>：最小干预保留结构记忆，新介入部分采用可逆、可识别的当代手法，新旧对话而非混淆；</div></div>
+<div class="item"><div class="n">•</div><div class="t"><b>第四步 运营反哺</b>：以租金与运营收入覆盖改造投入，形成可持续的资金平衡，具备REITs化潜力。</div></div>
+<div class="sub-h">对设计院的启示</div>
+<div class="item"><div class="n">•</div><div class="t">工业遗存更新是"设计溢价"最高的赛道之一，文化叙事能力（如"金缮"概念）是差异化竞争关键；</div></div>
+<div class="item"><div class="n">•</div><div class="t">需构建"遗产评估+空间设计+产业策划+运营测算"复合团队，或与专业运营方组成联合体；</div></div>
+<div class="item"><div class="n">•</div><div class="t">关注住建部历史文化传承类典型案例（永新古城、恩宁路等）的遴选标准，对标申报国家级/省级案例。</div></div>
+<div class="item"><div class="n">•</div><div class="t">来源：UED杂志 https://www.uedmagazine.net/?m=home&c=View&a=index&aid=3392 ；住建部典型案例集（湖北住建厅转发） https://zjt.hubei.gov.cn/bmdt/dtyw/mtjj/202503/t20250324_5587453.shtml</div></div>
+<div class="sub-h">其他本周值得关注的案例速览</div>
+<div class="item"><div class="n">•</div><div class="t"><b>南京"读城"推荐清单</b>：发布12个城市更新项目推荐点位，含前线大院文化创意园区（老粮库红砖建筑+数字科技）、浦口火车站片区更新等，探索"城市更新+文旅微旅行"公众传播模式（来源：中国江苏网 https://jsnews.jschina.com.cn/jsyw/202604/t20260417_s69e201f8e4b0cff2510449a8.shtml）。</div></div>
+<div class="item"><div class="n">•</div><div class="t"><b>武汉青和居社区"敲门问需"</b>："天天敲门组"将网格员、社区民警、志愿者纳入，独居空巢老人重点敲、其他家庭定期敲，分级分类掌握需求——共同缔造理念在社区更新中的落地样板（来源：南方网 https://www.southcn.com/node_07e973c1a3/26adc67d6e.shtml）。</div></div>
+<div class="item"><div class="n">•</div><div class="t"><b>重庆江北塔坪片区"大物业"</b>：将住宅、社区商业、市政道路、街区纳入"大物业"范畴，打破小区与街区服务壁垒，增强物业"造血"能力（来源：赣县区信息公开网转载 https://www.ganxian.gov.cn/gxqxxgk/c111291/202504/58fdb18b69d3476791611cbe75cebc75.shtml）。</div></div></div>
+              <div class="pic"><img src="img/case1.jpg" alt=""><div class="piccap">配图 · 城市更新</div></div></div></div>
         </div>
-      </div>
-    </div>
-    <div class="sub-h">其他本周案例速览</div>
-    <div class="focus">
-      <div class="fcard"><div class="fimg"><span class="badge">南京</span><img src="img/loft49_2.jpg?v=2" alt="" style="object-position:center;"></div><div class="fbody"><h4 style="font-size:20px;">12 个"读城"点位</h4><p style="font-size:17px;">前线大院创意园（老粮库+数字科技）、浦口火车站，探索"城市更新+文旅微旅行"。</p></div></div>
-      <div class="fcard"><div class="fimg"><span class="badge">武汉</span><img src="img/loft49_3.jpg?v=2" alt=""></div><div class="fbody"><h4 style="font-size:20px;">青和居"天天敲门组"</h4><p style="font-size:17px;">网格员+民警+志愿者分级问需，共同缔造理念的社区落地样板。</p></div></div>
-      <div class="fcard"><div class="fimg"><span class="badge">重庆</span><img src="img/loft49_1.jpg?v=2" alt=""></div><div class="fbody"><h4 style="font-size:20px;">塔坪片区"大物业"</h4><p style="font-size:17px;">住宅+商业+市政道路+街区一体服务，打破小区壁垒，增强"造血"能力。</p></div></div>
-    </div>
-  </div>
-</div>
-
-<!-- ===== 趋势前瞻 ===== -->
-<div class="sec">
-  <div class="sec-title c-purple">🔮 趋势前瞻 <span class="hint">中长期五大方向</span></div>
-  <div class="sec-body">
-    <div class="duo">
-      <div class="txt">
-        <div class="trends">
-          <div class="trend"><div class="tno">趋势 ①</div><h4>财政输血 → 资本造血</h4><p>专项债作资本金 + REITs + 三方共担，为约 <b>35 万亿</b>投资打开市场化通道。</p></div>
-          <div class="trend"><div class="tno">趋势 ②</div><h4>一城一策 → 国家法规+标准体系</h4><p>国家法规研究启动；规划、土地、金融政策融合深化。</p></div>
-          <div class="trend"><div class="tno">趋势 ③</div><h4>建设导向 → 运营前置</h4><p>设计院从"交付图纸"转向<b>交付运营场景</b>，社区治理成决定因素。</p></div>
-          <div class="trend"><div class="tno">趋势 ④</div><h4>数字化 + 绿色化双轮</h4><p>上海建"城市更新技术中心"；BIM、体检数字化、双碳改造成标配。</p></div>
-          <div class="trend" style="grid-column: 1/-1;"><div class="tno">趋势 ⑤</div><h4>工业遗存 × 文旅价值重估</h4><p>阳朔糖厂变酒店、郑州油化厂变街区；文化 IP 化运营带来持续设计需求。</p></div>
+        <div class="sec">
+          <div class="sec-title c-purple">🔮 🔮 趋势前瞻：城市更新中长期五大趋势</div>
+          <div class="sec-body"><div class="duo"><div class="txt"><div class="sub-h">趋势一：投融资模式从"财政输血"走向"资本造血"</div>
+<p style="font-size:20px;line-height:1.7;color:#374151;margin-bottom:8px;">"十五五"规划首次在国务院层面明确三项突破——专项债可作项目资本金、REITs写入五年规划、"政府+市场+居民"三方共担机制，共同指向为约35万亿城市更新投资打开市场化融资通道（来源：中能产业集群REITs解读 http://zhngroup.com/index.php/info/1608.html ）。未来Pre-REITs培育、资产证券化、公司债/中票等工具将全面普及，公益性项目与经营性资产打包平衡成为项目设计标配。</p>
+<div class="sub-h">趋势二：制度创新从"一城一策"走向"国家法规+标准体系"</div>
+<p style="font-size:20px;line-height:1.7;color:#374151;margin-bottom:8px;">国家层面城市更新法规研究已启动，4省20城条例提供实践样本；住建部将健全城市更新标准体系（来源：兰格钢铁网转住建部吹风会信息 https://info.lgmi.com/html/202606/08/1867.htm ）。规划、土地、金融政策融合（如过渡期政策原则上不超5年、存量用地支持国家鼓励产业）将持续深化（来源：新浪财经 https://finance.sina.com.cn/roll/2026-01-20/doc-inhhxvev6184260.shtml）。</p>
+<div class="sub-h">趋势三："运营前置"取代"建设导向"</div>
+<p style="font-size:20px;line-height:1.7;color:#374151;margin-bottom:8px;">从"四好"空间到完整社区5000个目标，衡量标准全面转向居民可感知的生活品质；物业运营、商业运营、社区治理（如"大物业"、敲门组）成为更新项目可持续性的决定因素，设计院需从"交付图纸"转向"交付运营场景"。</p>
+<div class="sub-h">趋势四：数字化与绿色化双轮驱动</div>
+<p style="font-size:20px;line-height:1.7;color:#374151;margin-bottom:8px;">上海建设"城市更新技术中心"聚焦关键技术升级（来源：中国城市规划网 https://www.planning.org.cn/news/view?id=17148 ）；BIM驱动的建造数字化、城市体检数字化、既有建筑绿色改造（双碳约束）将成为设计标配能力。</p>
+<div class="sub-h">趋势五：工业遗存与文旅融合的价值重估</div>
+<p style="font-size:20px;line-height:1.7;color:#374151;margin-bottom:8px;">人民日报3月探访系列（阳朔糖厂变酒店、合肥粮库变商场、郑州油化厂变街区）显示工业遗存活化已成文旅消费新载体（来源：广州日报转人民日报 https://news.dayoo.com/china/202603/24/139997_54939815.htm ）；住建部历史文化传承类典型案例持续扩容，文化IP化运营将带来持续设计需求。</p></div>
+              <div class="pic"><img src="img/skyline_sustainable.jpg" alt=""><div class="piccap">配图 · 城市更新</div></div></div></div>
         </div>
-      </div>
-      <div class="pic"><img src="img/skyline_sustainable.jpg?v=2" alt=""><div class="piccap">数字 + 绿色 + 资本：未来城市图景</div></div>
-    </div>
-  </div>
-</div>
-
-<!-- ===== 知识积累 ===== -->
-<div class="sec">
-  <div class="sec-title c-gold">📚 方法论收藏 · "四个一"工作框架</div>
-  <div class="sec-body">
-    <div class="grid4">
-      <div class="card4"><div class="c4t">① 体检一张表 · 现状诊断</div>
-        <ul><li>五维评估：建筑安全/基础设施/公共服务/历史文化/产业活力</li><li>分级输出：保留 / 改造 / 拆除三清单</li></ul></div>
-      <div class="card4"><div class="c4t">② 资金一本账 · 投融资测算</div>
-        <ul><li>国债管网最高补 70%、专项债收益覆盖 ≥1.2</li><li>按"可 REITs 化 / 可经营 / 纯公益"分类打包平衡</li></ul></div>
-      <div class="card4"><div class="c4t">③ 空间一张图 · 设计统筹</div>
-        <ul><li>片区统筹：建筑+街道+公共空间+市政+管网</li><li>落实"四好"标准，"留改拆"并举、应留尽留</li></ul></div>
-      <div class="card4"><div class="c4t">④ 运营一条链 · 全周期闭环</div>
-        <ul><li>运营方方案阶段介入，签长期运营协议</li><li>运营现金流反哺投入，测算 10–20 年回报</li></ul></div>
-    </div>
-    <div class="quote">✒️ "先算账、后画图；先定运营、再做设计；先保底线、再谈创新。"</div>
-  </div>
-</div>
-
-<!-- ===== 下周关注 ===== -->
-<div class="sec">
-  <div class="sec-title c-teal">📌 本周总结 · 下周关注</div>
-  <div class="sec-body">
-    <div style="background:#f0fdfa;border-radius:12px;padding:16px 20px;margin-bottom:14px;font-size:21px;color:#134e4a;line-height:1.7;">
-      <b>总结</b>：本周处"十五五"落地期，国家级无新文件，但<b>政策频次（132 次）、资金落地（970 亿 + 1600 亿）、立法进展（4省20城）</b>三线并进——城市更新处于制度与资金<b>"双加速"通道</b>。
-    </div>
-    <div class="watch">
-      <div class="witem"><div class="wno">关注 ①</div><div class="wt">各地"十五五"实施方案陆续公布</div></div>
-      <div class="witem"><div class="wno">关注 ②</div><div class="wt">中央财政入围城市（≤15）评审进展</div></div>
-      <div class="witem"><div class="wno">关注 ③</div><div class="wt">城市更新 REITs 发行案例</div></div>
-      <div class="witem"><div class="wno">关注 ④</div><div class="wt">合肥 50 社区、上海城中村开工/招商节点</div></div>
-    </div>
-  </div>
-</div>
-
-<div class="footer">
-  喵吉利 · AI 研究助手 整理出品 ｜ 2026-08-16 ｜ 配图：UED 杂志实景 + Pexels 图库<br>
-  ⚠️ 免责声明：本报告基于公开网络信息整理，政策名称、日期、数据以官方发布为准。
-</div>
-
-</body>
-</html>
+        <div class="sec">
+          <div class="sec-title c-gold">📚 📚 知识积累：城市更新项目"四个一"工作框架（方法论收藏）</div>
+          <div class="sec-body"><p style="font-size:20px;line-height:1.7;color:#374151;margin-bottom:8px;"><b>适用场景</b>：设计院参与城市更新项目前期咨询、方案竞赛、EPC+O投标时的结构化思考框架。</p>
+<div class="sub-h">框架总览：体检一张表 · 资金一本账 · 空间一张图 · 运营一条链</div>
+<p style="font-size:20px;line-height:1.7;color:#374151;margin-bottom:8px;"><b>1. 体检一张表（现状诊断）</b></p>
+<div class="item"><div class="n">•</div><div class="t">以城市体检指标为基础，建立"建筑安全—基础设施—公共服务—历史文化—产业活力"五维评估表；</div></div>
+<div class="item"><div class="n">•</div><div class="t">分级输出：保留（修缮活化）/改造（功能置换）/拆除（安全隐患）三类清单；</div></div>
+<div class="item"><div class="n">•</div><div class="t">工具参考：住建部城市体检技术指南、各地城市更新专项体检要求。</div></div>
+<p style="font-size:20px;line-height:1.7;color:#374151;margin-bottom:8px;"><b>2. 资金一本账（投融资测算）</b></p>
+<div class="item"><div class="n">•</div><div class="t">拆解资金来源：中央预算内投资、超长期特别国债（管网类最高补70%）、专项债（收益覆盖倍数≥1.2）、政策性银行专项借款、REITs/ABS、社会资本；</div></div>
+<div class="item"><div class="n">•</div><div class="t">平衡逻辑：经营性收入（租金、物业、停车、广告）+土地增值收益 vs 改造投入+运营成本；</div></div>
+<div class="item"><div class="n">•</div><div class="t">关键动作：按"可REITs化资产/可经营资产/纯公益资产"分类，设计打包平衡方案。</div></div>
+<p style="font-size:20px;line-height:1.7;color:#374151;margin-bottom:8px;"><b>3. 空间一张图（设计统筹）</b></p>
+<div class="item"><div class="n">•</div><div class="t">从"单点改造"升级为"片区统筹一张图"：统筹建筑、街道、公共空间、市政、地下管网；</div></div>
+<div class="item"><div class="n">•</div><div class="t">落实"四好"标准：好房子（适老化、隔音、层高）、好小区（加梯、物业）、好社区（15分钟生活圈）、好城区（韧性、绿色）；</div></div>
+<div class="item"><div class="n">•</div><div class="t">文化底线：严格执行历史文化保护要求，落实"留改拆"并举、应留尽留。</div></div>
+<p style="font-size:20px;line-height:1.7;color:#374151;margin-bottom:8px;"><b>4. 运营一条链（全周期闭环）</b></p>
+<div class="item"><div class="n">•</div><div class="t">运营前置：产业/商业/物业运营方在方案阶段即介入，签订长期运营协议；</div></div>
+<div class="item"><div class="n">•</div><div class="t">收益闭环：以运营现金流反哺改造投入，测算10-20年全周期回报；</div></div>
+<div class="item"><div class="n">•</div><div class="t">治理协同：建立"政府+运营方+居民"共治机制（借鉴武汉"天天敲门组"、重庆"大物业"模式）。</div></div>
+<div class="sub-h">一句话收藏</div>
+<div class="quote"><b>"先算账、后画图；先定运营、再做设计；先保底线、再谈创新。"</b></div></div>
+        </div>
+        <div class="sec">
+          <div class="sec-title c-teal">📌 📌 本周总结与下周关注</div>
+          <div class="sec-body"><div class="item"><div class="n">•</div><div class="t"><b>总结</b>：本周处于"十五五"规划发布后的地方落实期，国家级层面无新文件，但政策频次统计（年内132次地方政策）、资金落地（970亿+1600亿）、立法进展（4省20城条例）三条线索均显示城市更新处于制度与资金"双加速"通道。</div></div>
+<div class="item"><div class="n">•</div><div class="t"><b>下周关注</b>：① 各地"十五五"城市更新实施方案陆续公布情况；② 中央财政支持城市更新入围城市（≤15个）评审进展；③ 城市更新REITs发行案例动态；④ 合肥50个完整社区、上海城中村整体改造等项目的开工/招商节点。</div></div>
+<p style="font-size:20px;line-height:1.7;color:#374151;margin-bottom:8px;">*免责声明：本报告基于公开网络信息整理，所有政策名称、日期、数据均以官方发布为准；标注"本周"的信息以发布时间为准，跨周信息已注明原发时间。*</p></div>
+        </div>
+<div class="footer">喵吉利 · AI 研究助手 整理出品 ｜ 2026.08.16 ｜ 配图：Pexels 图库 ｜ 免责声明：信息以官方发布为准</div>
+</body></html>
